@@ -1,28 +1,28 @@
 {
-  "generated_at_utc": "2026-12-09T01:10:03.128242+00:00",
+  "generated_at_utc": "2026-12-09T07:32:30.735306+00:00",
   "config_path": "config/dclo_news_sources.yml",
   "totals": {
     "ACC": 725,
     "SKL": 236,
     "SRV": 22,
-    "AGR": 528,
-    "ECO": 169,
-    "OUT": 142,
-    "UNMAPPED": 8352,
-    "total_articles": 10174,
-    "mapped_articles": 1822,
-    "mapping_rate": 0.1791
+    "AGR": 533,
+    "ECO": 164,
+    "OUT": 139,
+    "UNMAPPED": 8413,
+    "total_articles": 10232,
+    "mapped_articles": 1819,
+    "mapping_rate": 0.1778
   },
   "by_publisher": [
     {
       "publisher_name": "Al Jazeera Technology",
       "primary_dclo_domain": "UNMAPPED",
-      "count": 805
+      "count": 813
     },
     {
       "publisher_name": "Google News Korea (Korean)",
       "primary_dclo_domain": "UNMAPPED",
-      "count": 732
+      "count": 733
     },
     {
       "publisher_name": "Google News China (Chinese)",
@@ -32,47 +32,47 @@
     {
       "publisher_name": "Google News Japan (Japanese)",
       "primary_dclo_domain": "UNMAPPED",
-      "count": 696
+      "count": 702
     },
     {
       "publisher_name": "Google News Saudi Arabia (Arabic)",
       "primary_dclo_domain": "UNMAPPED",
-      "count": 562
+      "count": 570
     },
     {
       "publisher_name": "Google News India (Hindi)",
       "primary_dclo_domain": "UNMAPPED",
-      "count": 546
+      "count": 551
     },
     {
       "publisher_name": "Heise Technology",
       "primary_dclo_domain": "UNMAPPED",
-      "count": 493
+      "count": 500
     },
     {
       "publisher_name": "CNA Technology",
       "primary_dclo_domain": "UNMAPPED",
-      "count": 353
+      "count": 361
     },
     {
       "publisher_name": "Wired",
       "primary_dclo_domain": "UNMAPPED",
-      "count": 329
+      "count": 335
     },
     {
       "publisher_name": "Google News UAE (Arabic)",
       "primary_dclo_domain": "UNMAPPED",
-      "count": 306
+      "count": 303
     },
     {
       "publisher_name": "Google News France (French)",
       "primary_dclo_domain": "UNMAPPED",
-      "count": 261
+      "count": 267
     },
     {
       "publisher_name": "Google News Indonesia (Indonesian)",
       "primary_dclo_domain": "UNMAPPED",
-      "count": 251
+      "count": 257
     },
     {
       "publisher_name": "Google News Germany (German)",
@@ -82,7 +82,7 @@
     {
       "publisher_name": "Google News Canada (English)",
       "primary_dclo_domain": "UNMAPPED",
-      "count": 218
+      "count": 223
     },
     {
       "publisher_name": "The Verge",
@@ -90,69 +90,69 @@
       "count": 215
     },
     {
-      "publisher_name": "Google News Germany (German)",
-      "primary_dclo_domain": "ACC",
-      "count": 176
+      "publisher_name": "Google News UK (English)",
+      "primary_dclo_domain": "UNMAPPED",
+      "count": 177
     },
     {
       "publisher_name": "TechCrunch",
       "primary_dclo_domain": "UNMAPPED",
-      "count": 175
+      "count": 176
     },
     {
-      "publisher_name": "Google News UK (English)",
-      "primary_dclo_domain": "UNMAPPED",
-      "count": 173
+      "publisher_name": "Google News Germany (German)",
+      "primary_dclo_domain": "ACC",
+      "count": 174
     },
     {
       "publisher_name": "Google News Brazil (Portuguese)",
       "primary_dclo_domain": "UNMAPPED",
-      "count": 169
+      "count": 168
     },
     {
       "publisher_name": "Google News India (Tamil)",
       "primary_dclo_domain": "UNMAPPED",
-      "count": 151
-    },
-    {
-      "publisher_name": "Google News Nigeria (English)",
-      "primary_dclo_domain": "UNMAPPED",
-      "count": 139
+      "count": 147
     },
     {
       "publisher_name": "ITWeb South Africa",
       "primary_dclo_domain": "UNMAPPED",
-      "count": 131
+      "count": 134
+    },
+    {
+      "publisher_name": "Google News Nigeria (English)",
+      "primary_dclo_domain": "UNMAPPED",
+      "count": 134
     },
     {
       "publisher_name": "Google News France (French)",
       "primary_dclo_domain": "AGR",
-      "count": 129
+      "count": 132
     },
     {
       "publisher_name": "Google News France (French)",
       "primary_dclo_domain": "ACC",
-      "count": 121
-    },
-    {
-      "publisher_name": "Google News Mexico (Spanish)",
-      "primary_dclo_domain": "UNMAPPED",
-      "count": 120
+      "count": 124
     },
     {
       "publisher_name": "Livemint Tech",
       "primary_dclo_domain": "UNMAPPED",
-      "count": 116
+      "count": 117
+    },
+    {
+      "publisher_name": "Google News Mexico (Spanish)",
+      "primary_dclo_domain": "UNMAPPED",
+      "count": 117
     },
     {
       "publisher_name": "Le Monde Numérique",
       "primary_dclo_domain": "UNMAPPED",
-      "count": 111
+      "count": 112
     },
     {
       "publisher_name": "Google News Australia (English)",
       "primary_dclo_domain": "UNMAPPED",
-      "count": 105
+      "count": 109
     },
     {
       "publisher_name": "Google News Korea (Korean)",
@@ -162,7 +162,7 @@
     {
       "publisher_name": "Economic Times Tech",
       "primary_dclo_domain": "UNMAPPED",
-      "count": 73
+      "count": 70
     },
     {
       "publisher_name": "Google News Australia (English)",
@@ -175,19 +175,24 @@
       "count": 60
     },
     {
-      "publisher_name": "Google News Nigeria (English)",
-      "primary_dclo_domain": "ECO",
-      "count": 52
-    },
-    {
-      "publisher_name": "Google News India (Hindi)",
-      "primary_dclo_domain": "AGR",
+      "publisher_name": "Google News China (Chinese)",
+      "primary_dclo_domain": "ACC",
       "count": 51
     },
     {
       "publisher_name": "Google News India (Hindi)",
-      "primary_dclo_domain": "ACC",
+      "primary_dclo_domain": "AGR",
+      "count": 50
+    },
+    {
+      "publisher_name": "Google News Nigeria (English)",
+      "primary_dclo_domain": "ECO",
       "count": 49
+    },
+    {
+      "publisher_name": "Google News India (Hindi)",
+      "primary_dclo_domain": "ACC",
+      "count": 48
     },
     {
       "publisher_name": "Google News Kenya (English)",
@@ -195,14 +200,9 @@
       "count": 48
     },
     {
-      "publisher_name": "Google News China (Chinese)",
-      "primary_dclo_domain": "ACC",
-      "count": 47
-    },
-    {
       "publisher_name": "Google News Japan (Japanese)",
       "primary_dclo_domain": "ACC",
-      "count": 46
+      "count": 45
     },
     {
       "publisher_name": "Google News Germany (German)",
@@ -225,14 +225,14 @@
       "count": 39
     },
     {
-      "publisher_name": "Google News Korea (Korean)",
-      "primary_dclo_domain": "OUT",
-      "count": 34
-    },
-    {
       "publisher_name": "Google News Mexico (Spanish)",
       "primary_dclo_domain": "ACC",
-      "count": 33
+      "count": 32
+    },
+    {
+      "publisher_name": "Google News Korea (Korean)",
+      "primary_dclo_domain": "OUT",
+      "count": 32
     },
     {
       "publisher_name": "Globo Tech",
@@ -247,12 +247,7 @@
     {
       "publisher_name": "Google News Korea (Korean)",
       "primary_dclo_domain": "AGR",
-      "count": 30
-    },
-    {
-      "publisher_name": "Google News China (Chinese)",
-      "primary_dclo_domain": "OUT",
-      "count": 29
+      "count": 28
     },
     {
       "publisher_name": "Google News China (Chinese)",
@@ -262,12 +257,12 @@
     {
       "publisher_name": "Google News Canada (English)",
       "primary_dclo_domain": "SKL",
-      "count": 26
+      "count": 27
     },
     {
       "publisher_name": "Google News China (Chinese)",
-      "primary_dclo_domain": "ECO",
-      "count": 25
+      "primary_dclo_domain": "OUT",
+      "count": 26
     },
     {
       "publisher_name": "Google News UAE (Arabic)",
@@ -278,6 +273,11 @@
       "publisher_name": "TechCrunch",
       "primary_dclo_domain": "ECO",
       "count": 24
+    },
+    {
+      "publisher_name": "Google News China (Chinese)",
+      "primary_dclo_domain": "ECO",
+      "count": 23
     },
     {
       "publisher_name": "Google News Australia (English)",
@@ -295,9 +295,9 @@
       "count": 19
     },
     {
-      "publisher_name": "Google News UK (English)",
-      "primary_dclo_domain": "SKL",
-      "count": 15
+      "publisher_name": "Google News Mexico (Spanish)",
+      "primary_dclo_domain": "AGR",
+      "count": 16
     },
     {
       "publisher_name": "Heise Technology",
@@ -312,17 +312,17 @@
     {
       "publisher_name": "Google News China (Chinese)",
       "primary_dclo_domain": "SKL",
-      "count": 14
+      "count": 15
     },
     {
-      "publisher_name": "Google News Mexico (Spanish)",
-      "primary_dclo_domain": "AGR",
-      "count": 14
+      "publisher_name": "Google News UK (English)",
+      "primary_dclo_domain": "SKL",
+      "count": 15
     },
     {
       "publisher_name": "ITWeb South Africa",
       "primary_dclo_domain": "AGR",
-      "count": 13
+      "count": 14
     },
     {
       "publisher_name": "Google News Saudi Arabia (Arabic)",
@@ -330,18 +330,23 @@
       "count": 13
     },
     {
-      "publisher_name": "Google News Kenya (English)",
-      "primary_dclo_domain": "ACC",
-      "count": 11
-    },
-    {
       "publisher_name": "Google News Indonesia (Indonesian)",
       "primary_dclo_domain": "OUT",
-      "count": 11
+      "count": 13
     },
     {
       "publisher_name": "Google News Brazil (Portuguese)",
       "primary_dclo_domain": "AGR",
+      "count": 11
+    },
+    {
+      "publisher_name": "Globo Tech",
+      "primary_dclo_domain": "AGR",
+      "count": 11
+    },
+    {
+      "publisher_name": "Google News India (Tamil)",
+      "primary_dclo_domain": "SKL",
       "count": 11
     },
     {
@@ -352,22 +357,17 @@
     {
       "publisher_name": "Google News Indonesia (Indonesian)",
       "primary_dclo_domain": "SKL",
-      "count": 11
-    },
-    {
-      "publisher_name": "Globo Tech",
-      "primary_dclo_domain": "AGR",
       "count": 10
     },
     {
-      "publisher_name": "Google News India (Tamil)",
-      "primary_dclo_domain": "SKL",
+      "publisher_name": "Google News Kenya (English)",
+      "primary_dclo_domain": "ACC",
       "count": 10
     },
     {
       "publisher_name": "Google News Korea (Korean)",
       "primary_dclo_domain": "SKL",
-      "count": 10
+      "count": 9
     },
     {
       "publisher_name": "Google News Brazil (Portuguese)",
@@ -380,14 +380,9 @@
       "count": 9
     },
     {
-      "publisher_name": "ITWeb South Africa",
-      "primary_dclo_domain": "ACC",
-      "count": 9
-    },
-    {
-      "publisher_name": "Google News UAE (Arabic)",
-      "primary_dclo_domain": "OUT",
-      "count": 9
+      "publisher_name": "CNA Technology",
+      "primary_dclo_domain": "AGR",
+      "count": 8
     },
     {
       "publisher_name": "Google News Nigeria (English)",
@@ -400,14 +395,19 @@
       "count": 8
     },
     {
-      "publisher_name": "Google News France (French)",
-      "primary_dclo_domain": "SKL",
+      "publisher_name": "Google News UAE (Arabic)",
+      "primary_dclo_domain": "OUT",
       "count": 8
     },
     {
-      "publisher_name": "CNA Technology",
-      "primary_dclo_domain": "AGR",
+      "publisher_name": "ITWeb South Africa",
+      "primary_dclo_domain": "ACC",
       "count": 8
+    },
+    {
+      "publisher_name": "Google News Indonesia (Indonesian)",
+      "primary_dclo_domain": "ACC",
+      "count": 7
     },
     {
       "publisher_name": "Google News Nigeria (English)",
@@ -420,13 +420,13 @@
       "count": 7
     },
     {
-      "publisher_name": "Google News Japan (Japanese)",
-      "primary_dclo_domain": "OUT",
+      "publisher_name": "Google News France (French)",
+      "primary_dclo_domain": "SKL",
       "count": 7
     },
     {
-      "publisher_name": "Google News Indonesia (Indonesian)",
-      "primary_dclo_domain": "ACC",
+      "publisher_name": "Google News Germany (German)",
+      "primary_dclo_domain": "OUT",
       "count": 7
     },
     {
@@ -435,13 +435,13 @@
       "count": 7
     },
     {
-      "publisher_name": "Google News Brazil (Portuguese)",
-      "primary_dclo_domain": "SRV",
+      "publisher_name": "Google News Indonesia (Indonesian)",
+      "primary_dclo_domain": "AGR",
       "count": 6
     },
     {
-      "publisher_name": "Google News Germany (German)",
-      "primary_dclo_domain": "OUT",
+      "publisher_name": "Google News Brazil (Portuguese)",
+      "primary_dclo_domain": "SRV",
       "count": 6
     },
     {
@@ -455,13 +455,23 @@
       "count": 6
     },
     {
-      "publisher_name": "Google News UK (English)",
-      "primary_dclo_domain": "AGR",
+      "publisher_name": "Globo Tech",
+      "primary_dclo_domain": "OUT",
       "count": 6
     },
     {
       "publisher_name": "Al Jazeera Technology",
       "primary_dclo_domain": "SKL",
+      "count": 6
+    },
+    {
+      "publisher_name": "El País Tecnología",
+      "primary_dclo_domain": "ACC",
+      "count": 6
+    },
+    {
+      "publisher_name": "CNA Technology",
+      "primary_dclo_domain": "ECO",
       "count": 6
     },
     {
@@ -470,24 +480,14 @@
       "count": 6
     },
     {
-      "publisher_name": "CNA Technology",
-      "primary_dclo_domain": "ECO",
-      "count": 6
-    },
-    {
-      "publisher_name": "Globo Tech",
+      "publisher_name": "Google News Japan (Japanese)",
       "primary_dclo_domain": "OUT",
       "count": 6
     },
     {
-      "publisher_name": "Google News Indonesia (Indonesian)",
+      "publisher_name": "Google News UK (English)",
       "primary_dclo_domain": "AGR",
       "count": 6
-    },
-    {
-      "publisher_name": "Al Jazeera Technology",
-      "primary_dclo_domain": "AGR",
-      "count": 5
     },
     {
       "publisher_name": "Google News Brazil (Portuguese)",
@@ -495,18 +495,18 @@
       "count": 5
     },
     {
-      "publisher_name": "El País Tecnología",
-      "primary_dclo_domain": "ACC",
+      "publisher_name": "Al Jazeera Technology",
+      "primary_dclo_domain": "AGR",
+      "count": 5
+    },
+    {
+      "publisher_name": "The Verge",
+      "primary_dclo_domain": "SKL",
       "count": 5
     },
     {
       "publisher_name": "Google News UAE (Arabic)",
       "primary_dclo_domain": "SKL",
-      "count": 5
-    },
-    {
-      "publisher_name": "ITWeb South Africa",
-      "primary_dclo_domain": "ECO",
       "count": 5
     },
     {
@@ -535,22 +535,12 @@
       "count": 5
     },
     {
-      "publisher_name": "The Verge",
-      "primary_dclo_domain": "SKL",
-      "count": 5
-    },
-    {
       "publisher_name": "Google News Saudi Arabia (Arabic)",
       "primary_dclo_domain": "SKL",
       "count": 5
     },
     {
-      "publisher_name": "TechCrunch",
-      "primary_dclo_domain": "SKL",
-      "count": 4
-    },
-    {
-      "publisher_name": "Wired",
+      "publisher_name": "Google News Canada (English)",
       "primary_dclo_domain": "ECO",
       "count": 4
     },
@@ -560,8 +550,18 @@
       "count": 4
     },
     {
-      "publisher_name": "Google News Canada (English)",
+      "publisher_name": "Wired",
       "primary_dclo_domain": "ECO",
+      "count": 4
+    },
+    {
+      "publisher_name": "Le Monde Numérique",
+      "primary_dclo_domain": "AGR",
+      "count": 4
+    },
+    {
+      "publisher_name": "TechCrunch",
+      "primary_dclo_domain": "SKL",
       "count": 4
     },
     {
@@ -580,8 +580,8 @@
       "count": 4
     },
     {
-      "publisher_name": "CNA Technology",
-      "primary_dclo_domain": "ACC",
+      "publisher_name": "ITWeb South Africa",
+      "primary_dclo_domain": "ECO",
       "count": 4
     },
     {
@@ -595,13 +595,13 @@
       "count": 4
     },
     {
-      "publisher_name": "Le Monde Numérique",
-      "primary_dclo_domain": "AGR",
-      "count": 4
+      "publisher_name": "Google News Brazil (Portuguese)",
+      "primary_dclo_domain": "ECO",
+      "count": 3
     },
     {
       "publisher_name": "Economic Times Tech",
-      "primary_dclo_domain": "SKL",
+      "primary_dclo_domain": "AGR",
       "count": 3
     },
     {
@@ -645,14 +645,14 @@
       "count": 3
     },
     {
-      "publisher_name": "Google News Brazil (Portuguese)",
-      "primary_dclo_domain": "ECO",
+      "publisher_name": "CNA Technology",
+      "primary_dclo_domain": "ACC",
       "count": 3
     },
     {
-      "publisher_name": "BBC Technology",
+      "publisher_name": "Economic Times Tech",
       "primary_dclo_domain": "SKL",
-      "count": 2
+      "count": 3
     },
     {
       "publisher_name": "Livemint Tech",
@@ -675,18 +675,18 @@
       "count": 2
     },
     {
-      "publisher_name": "Google News UK (English)",
+      "publisher_name": "Google News Mexico (Spanish)",
+      "primary_dclo_domain": "OUT",
+      "count": 2
+    },
+    {
+      "publisher_name": "BBC Technology",
+      "primary_dclo_domain": "SKL",
+      "count": 2
+    },
+    {
+      "publisher_name": "Google News France (French)",
       "primary_dclo_domain": "ECO",
-      "count": 2
-    },
-    {
-      "publisher_name": "Economic Times Tech",
-      "primary_dclo_domain": "AGR",
-      "count": 2
-    },
-    {
-      "publisher_name": "Livemint Tech",
-      "primary_dclo_domain": "AGR",
       "count": 2
     },
     {
@@ -705,23 +705,23 @@
       "count": 2
     },
     {
+      "publisher_name": "Google News UK (English)",
+      "primary_dclo_domain": "ECO",
+      "count": 2
+    },
+    {
+      "publisher_name": "Livemint Tech",
+      "primary_dclo_domain": "AGR",
+      "count": 2
+    },
+    {
       "publisher_name": "Heise Technology",
       "primary_dclo_domain": "ECO",
       "count": 2
     },
     {
-      "publisher_name": "Ars Technica",
-      "primary_dclo_domain": "SKL",
-      "count": 1
-    },
-    {
       "publisher_name": "Al Jazeera Technology",
       "primary_dclo_domain": "ACC",
-      "count": 1
-    },
-    {
-      "publisher_name": "Al Jazeera Technology",
-      "primary_dclo_domain": "ECO",
       "count": 1
     },
     {
@@ -745,18 +745,18 @@
       "count": 1
     },
     {
-      "publisher_name": "Google News Brazil (Portuguese)",
+      "publisher_name": "Ars Technica",
       "primary_dclo_domain": "SKL",
       "count": 1
     },
     {
-      "publisher_name": "Google News Canada (English)",
-      "primary_dclo_domain": "OUT",
+      "publisher_name": "Al Jazeera Technology",
+      "primary_dclo_domain": "ECO",
       "count": 1
     },
     {
-      "publisher_name": "Google News France (French)",
-      "primary_dclo_domain": "ECO",
+      "publisher_name": "Google News Brazil (Portuguese)",
+      "primary_dclo_domain": "SKL",
       "count": 1
     },
     {
@@ -790,7 +790,7 @@
       "count": 1
     },
     {
-      "publisher_name": "Google News Mexico (Spanish)",
+      "publisher_name": "Google News Canada (English)",
       "primary_dclo_domain": "OUT",
       "count": 1
     },
@@ -849,27 +849,27 @@
     {
       "country_iso3": "IND",
       "primary_dclo_domain": "UNMAPPED",
-      "count": 886
+      "count": 885
     },
     {
       "country_iso3": "QAT",
       "primary_dclo_domain": "UNMAPPED",
-      "count": 805
+      "count": 813
     },
     {
       "country_iso3": "KOR",
       "primary_dclo_domain": "UNMAPPED",
-      "count": 732
+      "count": 733
     },
     {
       "country_iso3": "USA",
       "primary_dclo_domain": "UNMAPPED",
-      "count": 725
+      "count": 732
     },
     {
       "country_iso3": "DEU",
       "primary_dclo_domain": "UNMAPPED",
-      "count": 725
+      "count": 732
     },
     {
       "country_iso3": "CHN",
@@ -879,82 +879,82 @@
     {
       "country_iso3": "JPN",
       "primary_dclo_domain": "UNMAPPED",
-      "count": 696
+      "count": 702
     },
     {
       "country_iso3": "SAU",
       "primary_dclo_domain": "UNMAPPED",
-      "count": 562
+      "count": 570
     },
     {
       "country_iso3": "FRA",
       "primary_dclo_domain": "UNMAPPED",
-      "count": 372
+      "count": 379
     },
     {
       "country_iso3": "SGP",
       "primary_dclo_domain": "UNMAPPED",
-      "count": 353
+      "count": 361
     },
     {
       "country_iso3": "ARE",
       "primary_dclo_domain": "UNMAPPED",
-      "count": 306
+      "count": 303
     },
     {
       "country_iso3": "IDN",
       "primary_dclo_domain": "UNMAPPED",
-      "count": 251
+      "count": 257
     },
     {
       "country_iso3": "GBR",
       "primary_dclo_domain": "UNMAPPED",
-      "count": 233
+      "count": 237
     },
     {
       "country_iso3": "CAN",
       "primary_dclo_domain": "UNMAPPED",
-      "count": 218
+      "count": 223
     },
     {
       "country_iso3": "BRA",
       "primary_dclo_domain": "UNMAPPED",
-      "count": 213
+      "count": 212
     },
     {
       "country_iso3": "DEU",
       "primary_dclo_domain": "ACC",
-      "count": 183
-    },
-    {
-      "country_iso3": "NGA",
-      "primary_dclo_domain": "UNMAPPED",
-      "count": 139
+      "count": 181
     },
     {
       "country_iso3": "FRA",
       "primary_dclo_domain": "AGR",
-      "count": 133
+      "count": 136
     },
     {
       "country_iso3": "ZAF",
       "primary_dclo_domain": "UNMAPPED",
-      "count": 131
+      "count": 134
+    },
+    {
+      "country_iso3": "NGA",
+      "primary_dclo_domain": "UNMAPPED",
+      "count": 134
     },
     {
       "country_iso3": "FRA",
       "primary_dclo_domain": "ACC",
-      "count": 125
+      "count": 128
     },
     {
       "country_iso3": "MEX",
       "primary_dclo_domain": "UNMAPPED",
-      "count": 120
+      "count": 117
     },
     {
       "country_iso3": "AUS",
       "primary_dclo_domain": "UNMAPPED",
-      "count": 105
+      "count": 109
     },
     {
       "country_iso3": "KOR",
@@ -979,12 +979,17 @@
     {
       "country_iso3": "IND",
       "primary_dclo_domain": "ACC",
-      "count": 56
+      "count": 55
+    },
+    {
+      "country_iso3": "CHN",
+      "primary_dclo_domain": "ACC",
+      "count": 51
     },
     {
       "country_iso3": "NGA",
       "primary_dclo_domain": "ECO",
-      "count": 52
+      "count": 49
     },
     {
       "country_iso3": "KEN",
@@ -992,14 +997,9 @@
       "count": 48
     },
     {
-      "country_iso3": "CHN",
-      "primary_dclo_domain": "ACC",
-      "count": 47
-    },
-    {
       "country_iso3": "JPN",
       "primary_dclo_domain": "ACC",
-      "count": 46
+      "count": 45
     },
     {
       "country_iso3": "JPN",
@@ -1017,14 +1017,19 @@
       "count": 36
     },
     {
-      "country_iso3": "KOR",
-      "primary_dclo_domain": "OUT",
-      "count": 34
-    },
-    {
       "country_iso3": "MEX",
       "primary_dclo_domain": "ACC",
-      "count": 33
+      "count": 32
+    },
+    {
+      "country_iso3": "KOR",
+      "primary_dclo_domain": "OUT",
+      "count": 32
+    },
+    {
+      "country_iso3": "IND",
+      "primary_dclo_domain": "SKL",
+      "count": 31
     },
     {
       "country_iso3": "CAN",
@@ -1032,24 +1037,14 @@
       "count": 31
     },
     {
-      "country_iso3": "KOR",
-      "primary_dclo_domain": "AGR",
-      "count": 30
-    },
-    {
       "country_iso3": "USA",
       "primary_dclo_domain": "ECO",
       "count": 30
     },
     {
-      "country_iso3": "IND",
-      "primary_dclo_domain": "SKL",
-      "count": 30
-    },
-    {
-      "country_iso3": "CHN",
-      "primary_dclo_domain": "OUT",
-      "count": 29
+      "country_iso3": "KOR",
+      "primary_dclo_domain": "AGR",
+      "count": 28
     },
     {
       "country_iso3": "CHN",
@@ -1059,12 +1054,12 @@
     {
       "country_iso3": "CAN",
       "primary_dclo_domain": "SKL",
-      "count": 26
+      "count": 27
     },
     {
       "country_iso3": "CHN",
-      "primary_dclo_domain": "ECO",
-      "count": 25
+      "primary_dclo_domain": "OUT",
+      "count": 26
     },
     {
       "country_iso3": "ARE",
@@ -1072,13 +1067,18 @@
       "count": 25
     },
     {
-      "country_iso3": "AUS",
-      "primary_dclo_domain": "SKL",
-      "count": 21
+      "country_iso3": "CHN",
+      "primary_dclo_domain": "ECO",
+      "count": 23
     },
     {
       "country_iso3": "BRA",
       "primary_dclo_domain": "AGR",
+      "count": 22
+    },
+    {
+      "country_iso3": "AUS",
+      "primary_dclo_domain": "SKL",
       "count": 21
     },
     {
@@ -1097,6 +1097,11 @@
       "count": 17
     },
     {
+      "country_iso3": "MEX",
+      "primary_dclo_domain": "AGR",
+      "count": 16
+    },
+    {
       "country_iso3": "BRA",
       "primary_dclo_domain": "OUT",
       "count": 15
@@ -1104,10 +1109,10 @@
     {
       "country_iso3": "CHN",
       "primary_dclo_domain": "SKL",
-      "count": 14
+      "count": 15
     },
     {
-      "country_iso3": "MEX",
+      "country_iso3": "ZAF",
       "primary_dclo_domain": "AGR",
       "count": 14
     },
@@ -1117,8 +1122,8 @@
       "count": 13
     },
     {
-      "country_iso3": "ZAF",
-      "primary_dclo_domain": "AGR",
+      "country_iso3": "IDN",
+      "primary_dclo_domain": "OUT",
       "count": 13
     },
     {
@@ -1128,18 +1133,13 @@
     },
     {
       "country_iso3": "USA",
-      "primary_dclo_domain": "SKL",
-      "count": 12
-    },
-    {
-      "country_iso3": "USA",
       "primary_dclo_domain": "ACC",
       "count": 12
     },
     {
-      "country_iso3": "IDN",
+      "country_iso3": "USA",
       "primary_dclo_domain": "SKL",
-      "count": 11
+      "count": 12
     },
     {
       "country_iso3": "ZAF",
@@ -1147,34 +1147,19 @@
       "count": 11
     },
     {
-      "country_iso3": "IDN",
-      "primary_dclo_domain": "OUT",
-      "count": 11
-    },
-    {
       "country_iso3": "KEN",
       "primary_dclo_domain": "ACC",
-      "count": 11
+      "count": 10
     },
     {
-      "country_iso3": "FRA",
-      "primary_dclo_domain": "SKL",
-      "count": 11
-    },
-    {
-      "country_iso3": "KOR",
+      "country_iso3": "IDN",
       "primary_dclo_domain": "SKL",
       "count": 10
     },
     {
-      "country_iso3": "ARE",
-      "primary_dclo_domain": "OUT",
-      "count": 9
-    },
-    {
-      "country_iso3": "ZAF",
-      "primary_dclo_domain": "ACC",
-      "count": 9
+      "country_iso3": "FRA",
+      "primary_dclo_domain": "SKL",
+      "count": 10
     },
     {
       "country_iso3": "IDN",
@@ -1182,9 +1167,9 @@
       "count": 9
     },
     {
-      "country_iso3": "SGP",
-      "primary_dclo_domain": "AGR",
-      "count": 8
+      "country_iso3": "KOR",
+      "primary_dclo_domain": "SKL",
+      "count": 9
     },
     {
       "country_iso3": "NGA",
@@ -1192,13 +1177,28 @@
       "count": 8
     },
     {
-      "country_iso3": "DEU",
-      "primary_dclo_domain": "SKL",
-      "count": 7
+      "country_iso3": "SGP",
+      "primary_dclo_domain": "AGR",
+      "count": 8
     },
     {
-      "country_iso3": "JPN",
+      "country_iso3": "ZAF",
+      "primary_dclo_domain": "ACC",
+      "count": 8
+    },
+    {
+      "country_iso3": "ARE",
       "primary_dclo_domain": "OUT",
+      "count": 8
+    },
+    {
+      "country_iso3": "DEU",
+      "primary_dclo_domain": "OUT",
+      "count": 8
+    },
+    {
+      "country_iso3": "DEU",
+      "primary_dclo_domain": "SKL",
       "count": 7
     },
     {
@@ -1217,9 +1217,9 @@
       "count": 7
     },
     {
-      "country_iso3": "DEU",
-      "primary_dclo_domain": "OUT",
-      "count": 7
+      "country_iso3": "QAT",
+      "primary_dclo_domain": "SKL",
+      "count": 6
     },
     {
       "country_iso3": "SGP",
@@ -1227,8 +1227,8 @@
       "count": 6
     },
     {
-      "country_iso3": "QAT",
-      "primary_dclo_domain": "SKL",
+      "country_iso3": "JPN",
+      "primary_dclo_domain": "OUT",
       "count": 6
     },
     {
@@ -1252,9 +1252,9 @@
       "count": 6
     },
     {
-      "country_iso3": "ARE",
-      "primary_dclo_domain": "SKL",
-      "count": 5
+      "country_iso3": "ESP",
+      "primary_dclo_domain": "ACC",
+      "count": 6
     },
     {
       "country_iso3": "CAN",
@@ -1262,8 +1262,8 @@
       "count": 5
     },
     {
-      "country_iso3": "ESP",
-      "primary_dclo_domain": "ACC",
+      "country_iso3": "ARE",
+      "primary_dclo_domain": "SKL",
       "count": 5
     },
     {
@@ -1272,8 +1272,8 @@
       "count": 5
     },
     {
-      "country_iso3": "ZAF",
-      "primary_dclo_domain": "ECO",
+      "country_iso3": "SAU",
+      "primary_dclo_domain": "ACC",
       "count": 5
     },
     {
@@ -1282,8 +1282,8 @@
       "count": 5
     },
     {
-      "country_iso3": "SAU",
-      "primary_dclo_domain": "ACC",
+      "country_iso3": "QAT",
+      "primary_dclo_domain": "AGR",
       "count": 5
     },
     {
@@ -1298,31 +1298,11 @@
     },
     {
       "country_iso3": "QAT",
-      "primary_dclo_domain": "AGR",
-      "count": 5
-    },
-    {
-      "country_iso3": "SGP",
-      "primary_dclo_domain": "ACC",
-      "count": 4
-    },
-    {
-      "country_iso3": "QAT",
       "primary_dclo_domain": "OUT",
       "count": 4
     },
     {
-      "country_iso3": "JPN",
-      "primary_dclo_domain": "ECO",
-      "count": 4
-    },
-    {
-      "country_iso3": "AUS",
-      "primary_dclo_domain": "ACC",
-      "count": 4
-    },
-    {
-      "country_iso3": "CAN",
+      "country_iso3": "ZAF",
       "primary_dclo_domain": "ECO",
       "count": 4
     },
@@ -1337,13 +1317,33 @@
       "count": 4
     },
     {
+      "country_iso3": "AUS",
+      "primary_dclo_domain": "ACC",
+      "count": 4
+    },
+    {
+      "country_iso3": "CAN",
+      "primary_dclo_domain": "ECO",
+      "count": 4
+    },
+    {
+      "country_iso3": "JPN",
+      "primary_dclo_domain": "ECO",
+      "count": 4
+    },
+    {
+      "country_iso3": "IND",
+      "primary_dclo_domain": "OUT",
+      "count": 3
+    },
+    {
       "country_iso3": "KOR",
       "primary_dclo_domain": "ECO",
       "count": 3
     },
     {
-      "country_iso3": "IND",
-      "primary_dclo_domain": "OUT",
+      "country_iso3": "SGP",
+      "primary_dclo_domain": "ACC",
       "count": 3
     },
     {
@@ -1354,6 +1354,21 @@
     {
       "country_iso3": "DEU",
       "primary_dclo_domain": "SRV",
+      "count": 2
+    },
+    {
+      "country_iso3": "FRA",
+      "primary_dclo_domain": "ECO",
+      "count": 2
+    },
+    {
+      "country_iso3": "MEX",
+      "primary_dclo_domain": "OUT",
+      "count": 2
+    },
+    {
+      "country_iso3": "DEU",
+      "primary_dclo_domain": "ECO",
       "count": 2
     },
     {
@@ -1372,23 +1387,8 @@
       "count": 2
     },
     {
-      "country_iso3": "DEU",
-      "primary_dclo_domain": "ECO",
-      "count": 2
-    },
-    {
       "country_iso3": "GBR",
       "primary_dclo_domain": "OUT",
-      "count": 1
-    },
-    {
-      "country_iso3": "FRA",
-      "primary_dclo_domain": "ECO",
-      "count": 1
-    },
-    {
-      "country_iso3": "ESP",
-      "primary_dclo_domain": "AGR",
       "count": 1
     },
     {
@@ -1407,18 +1407,18 @@
       "count": 1
     },
     {
+      "country_iso3": "ESP",
+      "primary_dclo_domain": "AGR",
+      "count": 1
+    },
+    {
       "country_iso3": "CAN",
       "primary_dclo_domain": "OUT",
       "count": 1
     },
     {
-      "country_iso3": "IDN",
-      "primary_dclo_domain": "SRV",
-      "count": 1
-    },
-    {
-      "country_iso3": "MEX",
-      "primary_dclo_domain": "OUT",
+      "country_iso3": "KEN",
+      "primary_dclo_domain": "SKL",
       "count": 1
     },
     {
@@ -1427,8 +1427,8 @@
       "count": 1
     },
     {
-      "country_iso3": "KEN",
-      "primary_dclo_domain": "SKL",
+      "country_iso3": "IDN",
+      "primary_dclo_domain": "SRV",
       "count": 1
     },
     {
