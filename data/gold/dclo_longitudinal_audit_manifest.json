@@ -1,8 +1,8 @@
 {
   "pipeline": "dclo_longitudinal_agent",
-  "run_id": "20261208T085710Z",
-  "started_at_utc": "2026-12-08T08:57:10.003836+00:00",
-  "completed_at_utc": "2026-12-08T08:57:10.899639+00:00",
+  "run_id": "20261209T082705Z",
+  "started_at_utc": "2026-12-09T08:27:05.017572+00:00",
+  "completed_at_utc": "2026-12-09T08:27:05.453109+00:00",
   "environment": {
     "python_version": "3.12.16 (main, Oct 26 2026, 02:48:44) [GCC 15.2.0]",
     "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
@@ -12,7 +12,7 @@
       "geopandas": "1.2.1",
       "sqlite3": "3.46.1"
     },
-    "git_commit": "ce0a5a53f5ca761a2ac665d28cc70d36098398b3"
+    "git_commit": "997a66c8c9a522bd3d6389e0be03fb2253a9f539"
   },
   "inputs": {
     "dclo_state_year": {
@@ -37,12 +37,12 @@
   "stages": [
     {
       "stage": "database_initialization",
-      "timestamp_utc": "2026-12-08T08:57:10.902915+00:00",
+      "timestamp_utc": "2026-12-09T08:27:05.455327+00:00",
       "notes": "Created core SQLite schema and seeded districts/villages/CSCs."
     },
     {
       "stage": "real_data_ingestion",
-      "timestamp_utc": "2026-12-08T08:57:10.902923+00:00",
+      "timestamp_utc": "2026-12-09T08:27:05.455332+00:00",
       "rows_state_year": 94,
       "rows_country_year": 577,
       "rows_primary_survey": 2,
@@ -50,7 +50,7 @@
     },
     {
       "stage": "panel_proximity_processing",
-      "timestamp_utc": "2026-12-08T08:57:10.902933+00:00",
+      "timestamp_utc": "2026-12-09T08:27:05.455337+00:00",
       "rows_in": 3000,
       "rows_out": 3000,
       "notes": "Calculated spatial travel distances and linguistic exclusions across 30-day panel."
