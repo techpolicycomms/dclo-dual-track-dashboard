@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "last_checked_utc": "2026-12-12T07:23:58.306911+00:00",
-  "last_update_utc": "2026-12-12T07:23:58.306911+00:00",
+  "last_checked_utc": "2026-12-12T12:13:40.393376+00:00",
+  "last_update_utc": "2026-12-12T12:13:40.393376+00:00",
   "last_update_reasons": [
     "article_fingerprint_changed",
     "new_articles_added"
   ],
-  "article_fingerprint_sha256": "aeedef8de2a4d12624a2a66a3e839fc7ca657324f078f36f7ebadcab02293868",
-  "article_count": 10349,
-  "mapped_count": 1838
+  "article_fingerprint_sha256": "dc5ef73957776d127a79c7ecd2596fe79a7da2b963aaab866453d8d899254513",
+  "article_count": 10364,
+  "mapped_count": 1841
 }
