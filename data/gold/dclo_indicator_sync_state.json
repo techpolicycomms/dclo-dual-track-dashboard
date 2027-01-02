@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_checked_utc": "2027-01-01T17:58:44.722780+00:00",
-  "last_rebuild_utc": "2027-01-01T17:58:44.722780+00:00",
+  "last_checked_utc": "2027-01-02T13:14:51.635690+00:00",
+  "last_rebuild_utc": "2027-01-02T13:14:51.635690+00:00",
   "last_rebuild_reasons": [
     "world_bank:fingerprint_changed",
     "world_bank:row_count_changed",
@@ -11,9 +11,9 @@
   "sources": {
     "world_bank": {
       "exists": true,
-      "row_count": 294408,
-      "core_row_count": 294408,
-      "observed_core_row_count": 135464,
+      "row_count": 293100,
+      "core_row_count": 293100,
+      "observed_core_row_count": 137968,
       "indicator_count": 18,
       "core_indicator_count": 18,
       "max_year_overall": 2025,
@@ -37,7 +37,7 @@
         "SP.DYN.LE00.IN": 2024,
         "SP.POP.GROW": 2025
       },
-      "fingerprint_sha256": "69a9ac84fb60aea4d5baffff218bae37813a79208fdfd8f13b3cbfa5ce4e684b"
+      "fingerprint_sha256": "44c52f8fb35c0267dfc1812db61d510a7010efad92d1e1f7b4c6bd6aa32c9edc"
     },
     "restcountries": {
       "exists": true,
